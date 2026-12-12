@@ -359,7 +359,7 @@ const placeOrder = async () => {
             </div>
           </div>
           <div className="flex-1">
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 p-4">
+            <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-3 p-4">
               {filteredProducts.map((p) => (
                 <div key={p.id} onClick={() => handleProductClick(p)} 
                   className={`cursor-pointer bg-white rounded-xl overflow-hidden border-2 transition-all group
