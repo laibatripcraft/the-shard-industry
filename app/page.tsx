@@ -366,7 +366,7 @@ const placeOrder = async () => {
                   ${clickedId === p.id 
                     ? "border-[#8B5E34] shadow-[0_0_25px_rgba(139,94,52,0.9),0_0_50px_rgba(212,163,115,0.6)] scale-105" 
                     : "border-[#E6D5B8] hover:border-[#A67C52] hover:shadow-[0_0_25px_rgba(139,94,52,0.4)] hover:-translate-y-1"}`}>
-                  <div className="h-44 overflow-hidden relative bg-white">
+                  <div className="aspect-square overflow-hidden relative bg-white">
                     <img src={p.img} className="w-full h-full object-cover group-hover:scale-110 duration-500" alt={p.title} />
                   </div>
                   <div className="p-4 bg-white"><h3 className="text-[14px] font-black tracking-widest text-[#8B5E34]">{p.title}</h3><p className="text-[12px] mt-1.5 font-black text-black">{p.code}</p><p className="text-[11px] mt-2.5 text-black/70">{p.desc}</p><p className="text-[10px] mt-3 text-[#A67C52] font-bold">VIEW GALLERY →</p></div>
