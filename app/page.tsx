@@ -369,7 +369,7 @@ const placeOrder = async () => {
                   <div className="aspect-square overflow-hidden relative bg-white">
                     <img src={p.img} className="w-full h-full object-cover group-hover:scale-110 duration-500" alt={p.title} />
                   </div>
-                  <div className="p-4 bg-white"><h3 className="text-[14px] font-black tracking-widest text-[#8B5E34]">{p.title}</h3><p className="text-[12px] mt-1.5 font-black text-black">{p.code}</p><p className="text-[11px] mt-2.5 text-black/70">{p.desc}</p><p className="text-[10px] mt-3 text-[#A67C52] font-bold">VIEW GALLERY →</p></div>
+                  <div className="p-2 bg-white"><h3 className="text-[14px] font-black tracking-widest text-[#8B5E34]">{p.title}</h3><p className="text-[12px] mt-1.5 font-black text-black">{p.code}</p><p className="text-[11px] mt-2.5 text-black/70">{p.desc}</p><p className="text-[10px] mt-3 text-[#A67C52] font-bold">VIEW GALLERY →</p></div>
                 </div>
               ))}
             </div>
